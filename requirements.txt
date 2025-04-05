@@ -1,0 +1,5 @@
+opencv-python
+ultralytics
+adafruit-circuitpython-dht
+requests
+python-dotenv
